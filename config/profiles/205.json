@@ -1,0 +1,23 @@
+{
+    "bean": {
+        "_v": 0,
+        "addr": "213.139.205.151",
+        "name": "TkStarIR-8le9tdmr",
+        "pass": "cf262892-b816-46e3-bff6-28adfe00f4a5",
+        "port": 1001,
+        "stream": {
+            "ed_len": 0,
+            "insecure": false,
+            "mux_s": 0,
+            "net": "tcp"
+        }
+    },
+    "gid": 5,
+    "id": 205,
+    "traffic": {
+        "dl": 35523149571,
+        "ul": 1117875500
+    },
+    "type": "vless",
+    "yc": 0
+}

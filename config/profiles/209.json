@@ -1,0 +1,23 @@
+{
+    "bean": {
+        "_v": 0,
+        "addr": "217.195.153.242",
+        "name": "TkStar-taomb7vy",
+        "pass": "401c859a-4e52-4b17-8755-f16e51b00c7d",
+        "port": 1006,
+        "stream": {
+            "ed_len": 0,
+            "insecure": false,
+            "mux_s": 0,
+            "net": "tcp"
+        }
+    },
+    "gid": 5,
+    "id": 209,
+    "traffic": {
+        "dl": 7457914963,
+        "ul": 265906871
+    },
+    "type": "vless",
+    "yc": 0
+}

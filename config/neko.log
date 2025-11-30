@@ -1,0 +1,644 @@
+n -> proxy]
+2025/11/29 21:09:22 [Warning] [2929864943] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [2929864943] proxy/http: failed to read response from [2001:67c:4e8:f002::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [921989112] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1539707245] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1539707245] proxy/http: failed to read response from 149.154.167.41:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [1539707245] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60968: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:22 [Warning] [2929864943] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60969: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:22 [Warning] [639818566] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [639818566] proxy/http: failed to read response from 149.154.175.55:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [639818566] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60975: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:22 [Warning] [1642572696] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1431010135] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1431010135] proxy/http: failed to read response from 149.154.175.52:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [1642572696] proxy/http: failed to read response from [2001:b28:f23d:f001::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [1431010135] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60974: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:22 [Warning] [1642572696] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60976: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:22 [Warning] [1809647064] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1405749801] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [2133756857] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1676249433] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1676249433] proxy/http: failed to read response from 149.154.167.92:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [2133756857] proxy/http: failed to read response from [2001:b28:f23f:f005::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [1004822524] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1004822524] proxy/http: failed to read response from 91.108.56.178:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [2810842293] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [2097828977] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [2810842293] proxy/http: failed to read response from [2001:67c:4e8:f004::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [784476072] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1764216924] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [830633580] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [1414165929] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:22 [Warning] [830633580] proxy/http: failed to read response from 91.108.56.178:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 [Warning] [1414165929] proxy/http: failed to read response from [2001:b28:f23f:f005::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:22 127.0.0.1:61158 accepted //sylvanas.gg:443 [http-in -> proxy]
+2025/11/29 21:09:22 127.0.0.1:61161 accepted //sylvanas.icu:443 [http-in -> proxy]
+2025/11/29 21:09:22 127.0.0.1:61164 accepted //sylvanas.org:443 [http-in -> proxy]
+2025/11/29 21:09:23 [Warning] [3434523716] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:23 [Warning] [3187514526] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:23 [Warning] [3434523716] proxy/http: failed to read response from [2001:b28:f23d:f003::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:23 [Warning] [3187514526] proxy/http: failed to read response from 149.154.175.100:80 > io: read/write on closed pipe
+2025/11/29 21:09:23 [Warning] [3178732923] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:23 [Warning] [3178732923] proxy/http: failed to read response from 149.154.167.41:80 > io: read/write on closed pipe
+2025/11/29 21:09:23 [Warning] [3434523716] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61057: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:23 [Warning] [3178732923] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61056: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:23 [Warning] [1618726712] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:23 [Warning] [1938173521] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:23 [Warning] [342299404] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:23 [Warning] [342299404] proxy/http: failed to read response from [2001:67c:4e8:f002::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:23 [Warning] [342299404] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61058: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:24 [Warning] [3300311778] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23d:f003::a:443 > address 2001:b28:f23d:f003::a:443: too many colons in address
+2025/11/29 21:09:24 [Warning] [2417861789] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f002::a:443 > address 2001:67c:4e8:f002::a:443: too many colons in address
+2025/11/29 21:09:24 127.0.0.1:61187 accepted http://149.154.175.100:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61188 accepted http://149.154.167.41:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61189 accepted http://[2001:b28:f23d:f003::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61190 accepted http://[2001:67c:4e8:f002::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61184 accepted //149.154.167.41:443 [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61183 accepted //149.154.175.100:443 [http-in -> proxy]
+2025/11/29 21:09:24 [Warning] [2492403854] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 [Warning] [1276826980] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 [Warning] [2157048458] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 [Warning] [2492403854] proxy/http: failed to read response from 149.154.167.41:80 > io: read/write on closed pipe
+2025/11/29 21:09:24 [Warning] [1276826980] proxy/http: failed to read response from 149.154.175.100:80 > io: read/write on closed pipe
+2025/11/29 21:09:24 [Warning] [3093747111] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 [Warning] [1016605101] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 [Warning] [1016605101] proxy/http: failed to read response from [2001:67c:4e8:f002::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:24 [Warning] [3036621850] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 [Warning] [3036621850] proxy/http: failed to read response from [2001:b28:f23d:f003::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:24 [Warning] [2492403854] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61119: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:24 [Warning] [1016605101] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61121: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:24 [Warning] [3036621850] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61120: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:24 [Warning] [1276826980] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61118: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:24 [Warning] [2766951686] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23d:f003::a:443 > address 2001:b28:f23d:f003::a:443: too many colons in address
+2025/11/29 21:09:24 [Warning] [1052883764] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/29 21:09:24 127.0.0.1:61218 accepted http://149.154.175.100:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61219 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61220 accepted http://[2001:b28:f23d:f003::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:24 [Warning] [1138732189] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/29 21:09:24 127.0.0.1:61221 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61213 accepted //149.154.175.100:443 [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61212 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61230 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61233 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61214 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/29 21:09:24 [Warning] [1353390415] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 [Warning] [2130726884] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 [Warning] [5987104] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:24 127.0.0.1:61263 accepted //sylvanas.icu:443 [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61264 accepted //sylvanas.gg:443 [http-in -> proxy]
+2025/11/29 21:09:24 127.0.0.1:61268 accepted //sylvanas.org:443 [http-in -> proxy]
+2025/11/29 21:09:25 127.0.0.1:61313 accepted http://detectportal.firefox.com/canonical.html [http-in -> proxy]
+2025/11/29 21:09:25 127.0.0.1:61316 accepted http://detectportal.firefox.com/success.txt?ipv4 [http-in -> proxy]
+2025/11/29 21:09:25 127.0.0.1:61319 accepted http://detectportal.firefox.com/success.txt?ipv6 [http-in -> proxy]
+2025/11/29 21:09:25 127.0.0.1:61323 accepted //profile.accounts.firefox.com:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61328 accepted //token.services.mozilla.com:443 [http-in -> proxy]
+2025/11/29 21:09:26 [Warning] [1709924104] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/29 21:09:26 [Warning] [4196967137] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23d:f003::a:443 > address 2001:b28:f23d:f003::a:443: too many colons in address
+2025/11/29 21:09:26 [Warning] [1202188323] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/29 21:09:26 [Warning] [3775098669] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::a:443 > address 2001:67c:4e8:f004::a:443: too many colons in address
+2025/11/29 21:09:26 [Warning] [2333032596] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f002::a:443 > address 2001:67c:4e8:f002::a:443: too many colons in address
+2025/11/29 21:09:26 127.0.0.1:61331 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61332 accepted http://149.154.175.100:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61333 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61334 accepted http://[2001:b28:f23d:f003::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61335 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61336 accepted http://149.154.167.92:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61339 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61337 accepted http://149.154.167.41:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61341 accepted http://[2001:67c:4e8:f004::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61342 accepted http://[2001:67c:4e8:f002::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61307 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61309 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61308 accepted //149.154.175.100:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61306 accepted //149.154.167.92:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61310 accepted //149.154.167.41:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61371 accepted //api.accounts.firefox.com:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61374 accepted //push.services.mozilla.com:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61377 accepted //chatgpt.com:443 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61380 accepted //www.youtube.com:443 [http-in -> proxy]
+2025/11/29 21:09:26 [Warning] [3453530979] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2327681801] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2643658462] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2327681801] proxy/http: failed to read response from [2001:67c:4e8:f002::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [2643658462] proxy/http: failed to read response from 149.154.167.41:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [286581293] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [286581293] proxy/http: failed to read response from [2001:b28:f23d:f003::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [3624010077] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [3624010077] proxy/http: failed to read response from 149.154.175.100:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [795984637] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2643658462] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61188: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:26 [Warning] [1395200568] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2136645716] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2136645716] proxy/http: failed to read response from [2001:b28:f23f:f005::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [1037454331] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [1358393537] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [1037454331] proxy/http: failed to read response from 149.154.175.100:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [1358393537] proxy/http: failed to read response from 91.108.56.178:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [1596040587] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [1596040587] proxy/http: failed to read response from 91.108.56.178:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [3173162028] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2136645716] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61221: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:26 [Warning] [1037454331] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61218: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:26 [Warning] [1596040587] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61230: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:26 [Warning] [2048179212] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2398574086] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [59886728] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2398574086] proxy/http: failed to read response from [2001:b28:f23f:f005::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [59886728] proxy/http: failed to read response from [2001:b28:f23d:f003::a]:80 > io: read/write on closed pipe
+2025/11/29 21:09:26 [Warning] [2398574086] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61233: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:26 [Warning] [917425330] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [2417934688] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 [Warning] [4270940899] app/proxyman/outbound: failed to process outbound traffic > proxy/vless/outbound: failed to find an available destination > common/retry: [dial tcp 213.139.205.151:1001: connectex: A socket operation was attempted to an unreachable network.] > common/retry: all retry attempts failed
+2025/11/29 21:09:26 127.0.0.1:61440 accepted http://detectportal.firefox.com/success.txt?ipv4 [http-in -> proxy]
+2025/11/29 21:09:26 127.0.0.1:61442 accepted http://detectportal.firefox.com/success.txt?ipv6 [http-in -> proxy]
+2025/11/29 21:09:27 127.0.0.1:61474 accepted http://detectportal.firefox.com/success.txt?ipv4 [http-in -> proxy]
+2025/11/29 21:09:27 127.0.0.1:61476 accepted http://detectportal.firefox.com/success.txt?ipv6 [http-in -> proxy]
+2025/11/29 21:09:27 [Warning] [1915618721] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61319: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:27 [Warning] [486354996] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61316: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:27 [Warning] [834197769] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61334: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:28 [Warning] [2228294814] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61342: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:28 127.0.0.1:61482 accepted //licensing.mp.microsoft.com:443 [http-in -> proxy]
+2025/11/29 21:09:28 127.0.0.1:61485 accepted //push.services.mozilla.com:443 [http-in -> proxy]
+2025/11/29 21:09:28 127.0.0.1:61487 accepted //rr2---sn-4g5ednrz.googlevideo.com:443 [http-in -> proxy]
+2025/11/29 21:09:29 [Warning] [1328312702] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23d:f003::a:443 > address 2001:b28:f23d:f003::a:443: too many colons in address
+2025/11/29 21:09:29 127.0.0.1:61494 accepted http://149.154.175.100:80/api [http-in -> proxy]
+2025/11/29 21:09:29 127.0.0.1:61495 accepted http://[2001:b28:f23d:f003::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:29 [Warning] [463734761] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::a:443 > address 2001:67c:4e8:f004::a:443: too many colons in address
+2025/11/29 21:09:29 127.0.0.1:61491 accepted //149.154.175.100:443 [http-in -> proxy]
+2025/11/29 21:09:29 127.0.0.1:61498 accepted http://149.154.167.92:80/api [http-in -> proxy]
+2025/11/29 21:09:29 127.0.0.1:61499 accepted http://[2001:67c:4e8:f004::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:29 127.0.0.1:61490 accepted //149.154.167.92:443 [http-in -> proxy]
+2025/11/29 21:09:29 [Warning] [2665757335] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/29 21:09:29 127.0.0.1:61506 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/29 21:09:29 127.0.0.1:61504 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/29 21:09:29 127.0.0.1:61507 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/29 21:09:29 [Warning] [3651722299] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/29 21:09:29 127.0.0.1:61513 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/29 21:09:29 127.0.0.1:61511 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/29 21:09:29 127.0.0.1:61514 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/29 21:09:29 [Warning] [3781354766] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61494: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:30 [Warning] [2568137500] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61495: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:30 [Warning] [689730106] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/29 21:09:30 127.0.0.1:61521 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/29 21:09:30 127.0.0.1:61522 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/29 21:09:30 127.0.0.1:61519 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/29 21:09:30 [Warning] [3456314303] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/29 21:09:30 127.0.0.1:61528 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/29 21:09:30 127.0.0.1:61529 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/29 21:09:30 127.0.0.1:61526 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/29 21:09:30 [Warning] [316112790] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61507: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:30 [Warning] [1148877171] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61506: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:30 [Warning] [3444039633] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61513: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:30 [Warning] [3968299445] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61522: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:31 127.0.0.1:61533 accepted //sync-1-us-west1-g.sync.services.mozilla.com:443 [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61535 accepted //sylvanas.icu:443 [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61537 accepted //sylvanas.gg:443 [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61539 accepted //sylvanas.org:443 [http-in -> proxy]
+2025/11/29 21:09:32 [Warning] [216273256] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/29 21:09:32 [Warning] [3852862972] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/29 21:09:32 [Warning] [2493537279] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/29 21:09:32 127.0.0.1:61547 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61549 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61548 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61550 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61551 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61554 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61541 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61542 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61543 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/29 21:09:32 [Warning] [936353595] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/29 21:09:32 127.0.0.1:61565 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61566 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/29 21:09:32 127.0.0.1:61563 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/29 21:09:32 [Warning] [2361283226] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61551: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:33 127.0.0.1:61570 accepted //rr2---sn-4g5ednrz.googlevideo.com:443 [http-in -> proxy]
+2025/11/29 21:09:33 [Warning] [1100092314] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61566: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:09:33 127.0.0.1:61572 accepted //tpc.googlesyndication.com:443 [http-in -> proxy]
+2025/11/29 21:09:33 127.0.0.1:61574 accepted //i.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:09:33 127.0.0.1:61576 accepted //rr2---sn-4g5edndd.googlevideo.com:443 [http-in -> proxy]
+2025/11/29 21:09:33 127.0.0.1:61578 accepted //sylvanas.gg:443 [http-in -> proxy]
+2025/11/29 21:09:33 127.0.0.1:61580 accepted //sylvanas.icu:443 [http-in -> proxy]
+2025/11/29 21:09:34 127.0.0.1:61582 accepted //www.gstatic.com:443 [http-in -> proxy]
+2025/11/29 21:09:34 127.0.0.1:61584 accepted //yt3.ggpht.com:443 [http-in -> proxy]
+2025/11/29 21:09:34 127.0.0.1:61586 accepted //ad.doubleclick.net:443 [http-in -> proxy]
+2025/11/29 21:09:34 127.0.0.1:61588 accepted //lh4.googleusercontent.com:443 [http-in -> proxy]
+2025/11/29 21:09:34 127.0.0.1:61590 accepted //i.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:09:34 127.0.0.1:61592 accepted //googleads.g.doubleclick.net:443 [http-in -> proxy]
+2025/11/29 21:09:35 127.0.0.1:61594 accepted //pagead2.googlesyndication.com:443 [http-in -> proxy]
+2025/11/29 21:09:35 127.0.0.1:61596 accepted //ade.googlesyndication.com:443 [http-in -> proxy]
+2025/11/29 21:09:37 127.0.0.1:61599 accepted //incoming.telemetry.mozilla.org:443 [http-in -> proxy]
+2025/11/29 21:09:37 127.0.0.1:61601 accepted //incoming.telemetry.mozilla.org:443 [http-in -> proxy]
+2025/11/29 21:09:37 127.0.0.1:61604 accepted http://ocsp.digicert.com/MFEwTzBNMEswSTAJBgUrDgMCGgUABBQ50otx%2Fh0Ztl%2Bz8SiPI7wEWVxDlQQUTiJUIBiV5uNu5g%2F6%2BrkS7QYXjzkCEAz1vQYrVgL0erhQLCPM8GY%3D [http-in -> proxy]
+2025/11/29 21:09:38 [Warning] [2601692588] app/proxyman/inbound: connection ends > proxy/http: failed to read http request > read tcp 127.0.0.1:2081->127.0.0.1:61604: wsarecv: An existing connection was forcibly closed by the remote host.
+2025/11/29 21:09:42 127.0.0.1:61612 accepted //i1.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:09:42 127.0.0.1:61614 accepted //i1.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:09:42 127.0.0.1:61616 accepted //i1.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:09:42 127.0.0.1:61618 accepted //i1.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:09:42 127.0.0.1:61620 accepted //i1.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:09:42 127.0.0.1:61622 accepted //i1.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:09:56 127.0.0.1:59135 accepted //edge.microsoft.com:443 [http-in -> proxy]
+2025/11/29 21:09:56 127.0.0.1:59137 accepted //www.bing.com:443 [http-in -> proxy]
+2025/11/29 21:09:58 127.0.0.1:59140 accepted http://tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=IR&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold [http-in -> proxy]
+2025/11/29 21:09:59 127.0.0.1:59142 accepted //licensing.mp.microsoft.com:443 [http-in -> proxy]
+2025/11/29 21:10:00 127.0.0.1:59144 accepted //licensing.mp.microsoft.com:443 [http-in -> proxy]
+2025/11/29 21:10:01 127.0.0.1:59146 accepted //licensing.mp.microsoft.com:443 [http-in -> proxy]
+2025/11/29 21:10:27 127.0.0.1:60061 accepted http://detectportal.firefox.com/canonical.html [http-in -> proxy]
+2025/11/29 21:10:27 127.0.0.1:60063 accepted http://detectportal.firefox.com/success.txt?ipv4 [http-in -> proxy]
+2025/11/29 21:10:27 127.0.0.1:60065 accepted http://detectportal.firefox.com/success.txt?ipv6 [http-in -> proxy]
+2025/11/29 21:10:38 127.0.0.1:60073 accepted http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl [http-in -> proxy]
+2025/11/29 21:10:38 127.0.0.1:60073 accepted http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/authrootstl.cab?20792cab2a1f4938 [http-in -> proxy]
+2025/11/29 21:10:38 127.0.0.1:60073 accepted http://c.pki.goog/r/r1.crl [http-in -> proxy]
+2025/11/29 21:10:39 127.0.0.1:60073 accepted http://x1.c.lencr.org/ [http-in -> proxy]
+2025/11/29 21:10:39 127.0.0.1:60073 accepted http://c.pki.goog/r/gsr1.crl [http-in -> proxy]
+2025/11/29 21:10:39 127.0.0.1:60073 accepted http://c.pki.goog/r/r4.crl [http-in -> proxy]
+2025/11/29 21:14:06 127.0.0.1:60163 accepted //edge.microsoft.com:443 [http-in -> proxy]
+2025/11/29 21:19:26 [Warning] [411013557] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/29 21:19:26 127.0.0.1:60294 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/29 21:19:26 127.0.0.1:60292 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/29 21:19:26 127.0.0.1:60295 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/29 21:19:26 [Warning] [745311657] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60295: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:21:11 127.0.0.1:60339 accepted //profile.accounts.firefox.com:443 [http-in -> proxy]
+2025/11/29 21:21:11 127.0.0.1:60341 accepted //sync-1-us-west1-g.sync.services.mozilla.com:443 [http-in -> proxy]
+2025/11/29 21:21:18 127.0.0.1:60346 accepted //ads.mozilla.org:443 [http-in -> proxy]
+2025/11/29 21:21:59 127.0.0.1:60362 accepted //rr1---sn-4g5ednrs.googlevideo.com:443 [http-in -> proxy]
+2025/11/29 21:21:59 127.0.0.1:60364 accepted //i.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:21:59 127.0.0.1:60366 accepted //tpc.googlesyndication.com:443 [http-in -> proxy]
+2025/11/29 21:21:59 127.0.0.1:60368 accepted //pagead2.googlesyndication.com:443 [http-in -> proxy]
+2025/11/29 21:22:00 127.0.0.1:60371 accepted //yt3.ggpht.com:443 [http-in -> proxy]
+2025/11/29 21:22:00 127.0.0.1:60373 accepted //ad.doubleclick.net:443 [http-in -> proxy]
+2025/11/29 21:22:00 127.0.0.1:60375 accepted //ade.googlesyndication.com:443 [http-in -> proxy]
+2025/11/29 21:22:09 127.0.0.1:60381 accepted //rr2---sn-4g5ednrz.googlevideo.com:443 [http-in -> proxy]
+2025/11/29 21:22:43 127.0.0.1:60395 accepted //location.services.mozilla.com:443 [http-in -> proxy]
+2025/11/29 21:24:29 [Warning] [2656073830] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23d:f001::a:443 > address 2001:b28:f23d:f001::a:443: too many colons in address
+2025/11/29 21:24:29 127.0.0.1:60440 accepted http://149.154.175.55:80/api [http-in -> proxy]
+2025/11/29 21:24:29 127.0.0.1:60439 accepted http://149.154.175.52:80/api [http-in -> proxy]
+2025/11/29 21:24:29 127.0.0.1:60441 accepted http://[2001:b28:f23d:f001::a]:80/api [http-in -> proxy]
+2025/11/29 21:24:29 127.0.0.1:60436 accepted //149.154.175.52:443 [http-in -> proxy]
+2025/11/29 21:24:29 127.0.0.1:60437 accepted //149.154.175.55:443 [http-in -> proxy]
+2025/11/29 21:24:29 [Warning] [2482670521] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60441: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:25:40 [Warning] [655294703] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/29 21:25:40 127.0.0.1:60476 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/29 21:25:40 127.0.0.1:60477 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/29 21:25:40 127.0.0.1:60474 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/29 21:25:40 [Warning] [1036893776] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60477: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:25:48 127.0.0.1:60485 accepted //incoming.telemetry.mozilla.org:443 [http-in -> proxy]
+2025/11/29 21:26:28 [Warning] [3313912252] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/29 21:26:28 127.0.0.1:60504 accepted http://91.108.56.189:80/api [http-in -> proxy]
+2025/11/29 21:26:28 127.0.0.1:60505 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/29 21:26:28 127.0.0.1:60502 accepted //91.108.56.189:443 [http-in -> proxy]
+2025/11/29 21:27:32 127.0.0.1:60532 accepted //v10.events.data.microsoft.com:443 [http-in -> proxy]
+2025/11/29 21:27:33 127.0.0.1:60540 accepted //login.live.com:443 [http-in -> proxy]
+2025/11/29 21:28:44 127.0.0.1:60586 accepted //activity.windows.com:443 [http-in -> proxy]
+2025/11/29 21:29:26 [Warning] [1750638495] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/29 21:29:26 127.0.0.1:60606 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/29 21:29:26 127.0.0.1:60607 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/29 21:29:26 127.0.0.1:60604 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/29 21:29:26 [Warning] [2546202332] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:60607: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/29 21:29:55 127.0.0.1:60620 accepted http://tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=IR&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold [http-in -> proxy]
+2025/11/29 21:30:30 127.0.0.1:60636 accepted //i.ytimg.com:443 [http-in -> proxy]
+2025/11/29 21:30:31 127.0.0.1:60639 accepted //tpc.googlesyndication.com:443 [http-in -> proxy]
+2025/11/29 21:31:15 127.0.0.1:60658 accepted //profile.accounts.firefox.com:443 [http-in -> proxy]
+2025/11/29 21:31:15 127.0.0.1:60660 accepted //sync-1-us-west1-g.sync.services.mozilla.com:443 [http-in -> proxy]
+2025/11/29 21:32:01 127.0.0.1:60678 accepted //stats.g.doubleclick.net:443 [http-in -> proxy]
+2025/11/29 21:32:22 127.0.0.1:60689 accepted //incoming.telemetry.mozilla.org:443 [http-in -> proxy]
+2025/11/30 07:28:51 nekoray_core grpc server listening at 127.0.0.1:61292
+2025/11/30 07:28:53 [Warning] core: Xray 1.8.4 started
+2025/11/30 07:28:59 [Warning] [2422610467] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/30 07:28:59 127.0.0.1:61296 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/30 07:28:59 127.0.0.1:61297 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/30 07:28:59 127.0.0.1:61294 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/30 07:28:59 [Warning] [2710028550] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::a:443 > address 2001:67c:4e8:f004::a:443: too many colons in address
+2025/11/30 07:28:59 127.0.0.1:61303 accepted http://149.154.167.92:80/api [http-in -> proxy]
+2025/11/30 07:28:59 127.0.0.1:61304 accepted http://[2001:67c:4e8:f004::a]:80/api [http-in -> proxy]
+2025/11/30 07:28:59 127.0.0.1:61301 accepted //149.154.167.92:443 [http-in -> proxy]
+2025/11/30 07:28:59 [Warning] [371993680] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61303: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:29:00 127.0.0.1:61308 accepted //td.telegram.org:443 [http-in -> proxy]
+2025/11/30 07:29:01 [Warning] [969795710] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:29:01 127.0.0.1:61312 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:29:01 127.0.0.1:61313 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:29:01 127.0.0.1:61310 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:29:01 [Warning] [1314293046] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61313: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:29:02 [Warning] [680995440] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::a:443 > address 2001:67c:4e8:f004::a:443: too many colons in address
+2025/11/30 07:29:02 127.0.0.1:61319 accepted http://149.154.167.92:80/api [http-in -> proxy]
+2025/11/30 07:29:02 127.0.0.1:61320 accepted http://[2001:67c:4e8:f004::a]:80/api [http-in -> proxy]
+2025/11/30 07:29:02 127.0.0.1:61317 accepted //149.154.167.92:443 [http-in -> proxy]
+2025/11/30 07:29:03 [Warning] [1311216994] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61320: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:29:04 [Warning] [1904381551] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23d:f001::a:443 > address 2001:b28:f23d:f001::a:443: too many colons in address
+2025/11/30 07:29:04 127.0.0.1:61327 accepted http://149.154.175.56:80/api [http-in -> proxy]
+2025/11/30 07:29:04 127.0.0.1:61328 accepted http://149.154.175.53:80/api [http-in -> proxy]
+2025/11/30 07:29:04 127.0.0.1:61329 accepted http://[2001:b28:f23d:f001::a]:80/api [http-in -> proxy]
+2025/11/30 07:29:04 127.0.0.1:61324 accepted //149.154.175.56:443 [http-in -> proxy]
+2025/11/30 07:29:04 127.0.0.1:61325 accepted //149.154.175.53:443 [http-in -> proxy]
+2025/11/30 07:29:04 [Warning] [1960000327] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:29:04 127.0.0.1:61337 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:29:04 127.0.0.1:61338 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:29:04 127.0.0.1:61335 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:29:04 [Warning] [2448088423] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61329: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:29:04 [Warning] [1162218259] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61337: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:29:58 127.0.0.1:61344 accepted //activity.windows.com:443 [http-in -> proxy]
+2025/11/30 07:30:52 [Warning] [2344691409] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:30:52 127.0.0.1:61349 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:30:52 127.0.0.1:61347 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:30:52 127.0.0.1:61350 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:30:52 [Warning] [961548030] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61350: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:30:52 [Warning] [1387218787] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61349: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:32:31 127.0.0.1:61357 accepted http://dl.google.com/edgedl/diffgen-puffin/hfnkpimlhhgieaddgfemjhofmfblmnib/0ff8972f170b810bbd302736a46dad069a5970ff7594645ce3349d9d9421fc82 [http-in -> proxy]
+2025/11/30 07:32:31 127.0.0.1:61357 accepted http://dl.google.com/edgedl/diffgen-puffin/hfnkpimlhhgieaddgfemjhofmfblmnib/0ff8972f170b810bbd302736a46dad069a5970ff7594645ce3349d9d9421fc82 [http-in -> proxy]
+2025/11/30 07:32:33 127.0.0.1:61357 accepted http://dl.google.com/edgedl/diffgen-puffin/hfnkpimlhhgieaddgfemjhofmfblmnib/0ff8972f170b810bbd302736a46dad069a5970ff7594645ce3349d9d9421fc82 [http-in -> proxy]
+2025/11/30 07:32:34 127.0.0.1:61357 accepted http://dl.google.com/edgedl/diffgen-puffin/hfnkpimlhhgieaddgfemjhofmfblmnib/0ff8972f170b810bbd302736a46dad069a5970ff7594645ce3349d9d9421fc82 [http-in -> proxy]
+2025/11/30 07:33:00 127.0.0.1:61362 accepted //licensing.mp.microsoft.com:443 [http-in -> proxy]
+2025/11/30 07:39:30 [Warning] [664954557] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:39:30 127.0.0.1:61369 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:39:30 127.0.0.1:61370 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:39:30 127.0.0.1:61367 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:39:30 [Warning] [2802629074] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61369: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:39:37 127.0.0.1:61374 accepted http://tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=IR&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold [http-in -> proxy]
+2025/11/30 07:39:38 127.0.0.1:61376 accepted //www.microvirt.com:443 [http-in -> proxy]
+2025/11/30 07:40:55 127.0.0.1:61378 accepted //oauth2.googleapis.com:443 [http-in -> proxy]
+2025/11/30 07:40:56 127.0.0.1:61380 accepted //cloudcode-pa.googleapis.com:443 [http-in -> proxy]
+2025/11/30 07:40:57 127.0.0.1:61382 accepted //edge.microsoft.com:443 [http-in -> proxy]
+2025/11/30 07:40:58 127.0.0.1:61384 accepted //edge.microsoft.com:443 [http-in -> proxy]
+2025/11/30 07:40:58 127.0.0.1:61386 accepted //www.bing.com:443 [http-in -> proxy]
+2025/11/30 07:42:34 [Warning] [383471160] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23d:f001::a:443 > address 2001:b28:f23d:f001::a:443: too many colons in address
+2025/11/30 07:42:34 127.0.0.1:61401 accepted http://149.154.175.56:80/api [http-in -> proxy]
+2025/11/30 07:42:34 127.0.0.1:61402 accepted http://149.154.175.53:80/api [http-in -> proxy]
+2025/11/30 07:42:34 127.0.0.1:61403 accepted http://[2001:b28:f23d:f001::a]:80/api [http-in -> proxy]
+2025/11/30 07:42:34 127.0.0.1:61399 accepted //149.154.175.53:443 [http-in -> proxy]
+2025/11/30 07:42:34 127.0.0.1:61398 accepted //149.154.175.56:443 [http-in -> proxy]
+2025/11/30 07:42:35 [Warning] [3648368598] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61403: wsasend: An existing connection was forcibly closed by the remote host.
+2025/11/30 07:42:35 [Warning] [377248230] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61402: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:42:41 127.0.0.1:61410 accepted //checkappexec.microsoft.com:443 [http-in -> proxy]
+2025/11/30 07:42:44 [Warning] [916247413] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:42:44 [Warning] [765440009] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:42:44 127.0.0.1:61416 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:42:44 127.0.0.1:61417 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:42:44 127.0.0.1:61418 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:42:44 127.0.0.1:61419 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:42:44 127.0.0.1:61413 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:42:44 127.0.0.1:61412 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:42:44 [Warning] [3152206453] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61418: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:43:45 [Warning] [4284702067] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:43:45 127.0.0.1:61459 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:43:45 127.0.0.1:61460 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:43:45 127.0.0.1:61457 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:43:46 [Warning] [1864787373] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61459: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:43:46 [Warning] [673118559] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61460: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:44:04 [Warning] [3747089526] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:44:04 127.0.0.1:61482 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61483 accepted http://149.154.167.41:80/api [http-in -> proxy]
+2025/11/30 07:44:04 [Warning] [368960762] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f002::a:443 > address 2001:67c:4e8:f002::a:443: too many colons in address
+2025/11/30 07:44:04 [Warning] [3626644740] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:44:04 127.0.0.1:61481 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61484 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61485 accepted http://[2001:67c:4e8:f002::a]:80/api [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61486 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:44:04 [Warning] [1335895875] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23d:f001::a:443 > address 2001:b28:f23d:f001::a:443: too many colons in address
+2025/11/30 07:44:04 127.0.0.1:61473 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61472 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61474 accepted //149.154.167.41:443 [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61493 accepted http://149.154.175.56:80/api [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61495 accepted http://149.154.175.53:80/api [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61496 accepted http://[2001:b28:f23d:f001::a]:80/api [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61479 accepted //149.154.175.53:443 [http-in -> proxy]
+2025/11/30 07:44:04 127.0.0.1:61475 accepted //149.154.175.56:443 [http-in -> proxy]
+2025/11/30 07:44:04 [Warning] [555220306] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61486: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:44:04 [Warning] [2714024782] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61481: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:44:04 [Warning] [203481284] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61496: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:44:04 [Warning] [1036122293] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61495: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:50:29 [Warning] [3438299567] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 07:50:29 127.0.0.1:61664 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 07:50:29 127.0.0.1:61665 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 07:50:29 127.0.0.1:61662 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 07:54:20 [Warning] [2474258628] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/30 07:54:20 127.0.0.1:61781 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/30 07:54:20 127.0.0.1:61782 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/30 07:54:20 127.0.0.1:61779 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/30 07:54:21 [Warning] [2334380673] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61782: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:54:21 [Warning] [3256638025] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61781: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 07:54:42 127.0.0.1:61802 accepted //v10.events.data.microsoft.com:443 [http-in -> proxy]
+2025/11/30 07:55:44 127.0.0.1:61830 accepted http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/authrootstl.cab?2034ce36eb44189c [http-in -> proxy]
+2025/11/30 07:56:36 127.0.0.1:61853 accepted //licensing.mp.microsoft.com:443 [http-in -> proxy]
+2025/11/30 07:59:25 127.0.0.1:61935 accepted //activity.windows.com:443 [http-in -> proxy]
+2025/11/30 08:00:41 [Warning] [2269098753] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:00:41 127.0.0.1:61971 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:00:41 127.0.0.1:61972 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:00:41 127.0.0.1:61969 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:00:42 [Warning] [524154496] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:61972: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 08:03:13 [Warning] [1702499699] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:03:13 127.0.0.1:62041 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:03:13 127.0.0.1:62039 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:03:13 127.0.0.1:62042 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:03:13 [Warning] [2790281901] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:62042: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 08:03:20 127.0.0.1:62049 accepted //licensing.mp.microsoft.com:443 [http-in -> proxy]
+2025/11/30 08:03:38 [Warning] [1229194738] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:03:38 127.0.0.1:62066 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:03:38 127.0.0.1:62067 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:03:38 [Warning] [2110290713] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:03:38 [Warning] [1068071859] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:03:38 127.0.0.1:62060 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:03:38 127.0.0.1:62070 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:03:38 127.0.0.1:62071 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:03:38 127.0.0.1:62072 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:03:38 127.0.0.1:62074 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:03:38 127.0.0.1:62061 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:03:38 127.0.0.1:62062 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:03:38 [Warning] [2417955493] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:62072: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 08:04:20 [Warning] [811853853] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/30 08:04:20 127.0.0.1:62100 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/30 08:04:20 127.0.0.1:62101 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/30 08:04:20 127.0.0.1:62098 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/30 08:04:21 [Warning] [135395010] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:62101: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 08:05:22 [Warning] [2295015798] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:05:22 [Warning] [4233391710] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:05:22 127.0.0.1:62136 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:05:22 [Warning] [2120170857] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:05:22 127.0.0.1:62137 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:05:22 127.0.0.1:62138 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:05:22 127.0.0.1:62139 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:05:22 127.0.0.1:62140 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:05:22 127.0.0.1:62142 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:05:22 127.0.0.1:62132 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:05:22 127.0.0.1:62130 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:05:22 127.0.0.1:62131 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:05:22 [Warning] [2016289537] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:62140: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 08:05:22 [Warning] [93381728] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:62137: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 08:05:27 127.0.0.1:62154 accepted //licensing.mp.microsoft.com:443 [http-in -> proxy]
+2025/11/30 08:05:41 127.0.0.1:62161 accepted //checkappexec.microsoft.com:443 [http-in -> proxy]
+2025/11/30 08:07:02 127.0.0.1:62206 accepted //soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62208 accepted //invite.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62210 accepted //dwt.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62212 accepted //style.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62214 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62216 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62218 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62220 accepted //cdn.cookielaw.org:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62222 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62224 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62225 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:03 127.0.0.1:62228 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:04 127.0.0.1:62232 accepted //sylvanas.org:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62234 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62236 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62238 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62240 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62242 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62244 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62246 accepted //cdn.cookielaw.org:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62248 accepted //prodregistryv2.org:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62250 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62253 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62252 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62256 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62257 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62260 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62262 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62264 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62266 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62268 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62270 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62272 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62274 accepted //cdn.moengage.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62276 accepted //dwt.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62278 accepted //htlbid.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62279 accepted //securepubads.g.doubleclick.net:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62282 accepted //sb.scorecardresearch.com:443 [http-in -> proxy]
+2025/11/30 08:07:05 127.0.0.1:62284 accepted //graph.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:06 127.0.0.1:62287 accepted //i1.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:06 127.0.0.1:62289 accepted //i1.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:06 127.0.0.1:62291 accepted //dn0qt3r0xannq.cloudfront.net:443 [http-in -> proxy]
+2025/11/30 08:07:06 127.0.0.1:62293 accepted //dn0qt3r0xannq.cloudfront.net:443 [http-in -> proxy]
+2025/11/30 08:07:06 127.0.0.1:62295 accepted //sync-1-us-west1-g.sync.services.mozilla.com:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62297 accepted //raven-edge.aditude.io:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62299 accepted //edge.aditude.io:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62301 accepted //cadmus.script.ac:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62302 accepted //geo-location.prebid.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62305 accepted //synchrobox.adswizz.com:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62307 accepted //cdn.adswizz.com:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62309 accepted //www.googletagmanager.com:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62311 accepted //o4505708692307968.ingest.us.sentry.io:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62313 accepted //raven-static.aditude.io:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62315 accepted //o4505708692307968.ingest.us.sentry.io:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62317 accepted //secure.quantserve.com:443 [http-in -> proxy]
+2025/11/30 08:07:07 127.0.0.1:62319 accepted //velvetcake.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62321 accepted //al.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62323 accepted //al.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62325 accepted //al.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62327 accepted //al.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62329 accepted //al.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62331 accepted //al.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62333 accepted //synchroscript.deliveryengine.adswizz.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62335 accepted //b9d48a7359308480a482ecd5b19c894a.safeframe.googlesyndication.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62338 accepted //geo.aditude.io:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62340 accepted //i.clean.gg:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62343 accepted //delivery-cdn-cf.adswizz.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62345 accepted //invstatic101.creativecdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62347 accepted //cdn-ima.33across.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62346 accepted //ads.pubmatic.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62351 accepted //a1.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62353 accepted //raven-edge.aditude.io:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62356 accepted //www.google-analytics.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62355 accepted //static.criteo.net:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62359 accepted //cdn.taboola.com:443 [http-in -> proxy]
+2025/11/30 08:07:08 127.0.0.1:62361 accepted //websdk.appsflyer.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62363 accepted //stats.g.doubleclick.net:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62364 accepted //rules.quantcount.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62365 accepted //c.amazon-adsystem.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62370 accepted //ups.analytics.yahoo.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62369 accepted //pixel.quantserve.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62371 accepted //id5-sync.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62372 accepted //id.crwdcntrl.net:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62377 accepted //gum.criteo.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62380 accepted //connect.facebook.net:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62381 accepted //www.redditstatic.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62385 accepted //www.googletagmanager.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62388 accepted //gum.criteo.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62390 accepted //pixel.quantserve.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62393 accepted //ams-pageview-public.s3.amazonaws.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62395 accepted //wa.appsflyer.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62397 accepted //gum.criteo.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62399 accepted //pagead2.googlesyndication.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62401 accepted //lb.eu-1-id5-sync.com:443 [http-in -> proxy]
+2025/11/30 08:07:09 127.0.0.1:62403 accepted //pixel-config.reddit.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62405 accepted //dnacdn.net:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62407 accepted //ag.gbc.criteo.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62409 accepted //gem.gbc.criteo.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62411 accepted //trc.taboola.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62412 accepted //trc.taboola.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62416 accepted //image6.pubmatic.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62415 accepted //alb.reddit.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62419 accepted //mug.criteo.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62421 accepted //config.aps.amazon-adsystem.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62423 accepted //mug.criteo.com:443 [http-in -> proxy]
+2025/11/30 08:07:10 127.0.0.1:62425 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:11 127.0.0.1:62427 accepted //cdn-ima.33across.com:443 [http-in -> proxy]
+2025/11/30 08:07:11 127.0.0.1:62429 accepted //playback.media-streaming.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:11 127.0.0.1:62431 accepted //pips.taboola.com:443 [http-in -> proxy]
+2025/11/30 08:07:11 127.0.0.1:62433 accepted //cds.taboola.com:443 [http-in -> proxy]
+2025/11/30 08:07:12 127.0.0.1:62435 accepted //api-auth.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:12 127.0.0.1:62437 accepted //www.facebook.com:443 [http-in -> proxy]
+2025/11/30 08:07:12 127.0.0.1:62439 accepted //api-auth.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:07:13 127.0.0.1:62443 accepted //event-ingestor.judy.pnap.aditude.cloud:443 [http-in -> proxy]
+2025/11/30 08:07:14 127.0.0.1:62445 accepted //trc-events.taboola.com:443 [http-in -> proxy]
+2025/11/30 08:07:14 127.0.0.1:62447 accepted //trc-events.taboola.com:443 [http-in -> proxy]
+2025/11/30 08:07:15 127.0.0.1:62450 accepted //sdk-04.moengage.com:443 [http-in -> proxy]
+2025/11/30 08:07:15 127.0.0.1:62452 accepted //sdk-04.moengage.com:443 [http-in -> proxy]
+2025/11/30 08:07:15 127.0.0.1:62454 accepted //sdk-04.moengage.com:443 [http-in -> proxy]
+2025/11/30 08:07:15 127.0.0.1:62456 accepted //cf-hls-media.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:07:31 127.0.0.1:62464 accepted http://tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=IR&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold [http-in -> proxy]
+2025/11/30 08:07:32 127.0.0.1:62468 accepted //www.facebook.com:443 [http-in -> proxy]
+2025/11/30 08:07:54 127.0.0.1:62477 accepted //sdk-04.moengage.com:443 [http-in -> proxy]
+2025/11/30 08:07:54 127.0.0.1:62479 accepted //sdk-04.moengage.com:443 [http-in -> proxy]
+2025/11/30 08:07:54 127.0.0.1:62481 accepted //ep1.adtrafficquality.google:443 [http-in -> proxy]
+2025/11/30 08:07:54 127.0.0.1:62483 accepted //esp.rtbhouse.com:443 [http-in -> proxy]
+2025/11/30 08:07:55 127.0.0.1:62487 accepted //ep2.adtrafficquality.google:443 [http-in -> proxy]
+2025/11/30 08:07:55 127.0.0.1:62489 accepted //pagead2.googlesyndication.com:443 [http-in -> proxy]
+2025/11/30 08:07:57 127.0.0.1:62493 accepted //ep1.adtrafficquality.google:443 [http-in -> proxy]
+2025/11/30 08:08:55 127.0.0.1:62516 accepted //update.googleapis.com:443 [http-in -> proxy]
+2025/11/30 08:09:42 [Warning] [2569946245] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:09:42 127.0.0.1:62537 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:09:42 127.0.0.1:62536 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:09:42 127.0.0.1:62534 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:09:42 [Warning] [3782292731] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:62536: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 08:10:12 127.0.0.1:62553 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:10:12 127.0.0.1:62555 accepted //www.facebook.com:443 [http-in -> proxy]
+2025/11/30 08:10:12 127.0.0.1:62557 accepted //www.facebook.com:443 [http-in -> proxy]
+2025/11/30 08:10:13 127.0.0.1:62559 accepted //graph.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:10:13 127.0.0.1:62561 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:10:13 127.0.0.1:62565 accepted //prodregistryv2.org:443 [http-in -> proxy]
+2025/11/30 08:10:13 127.0.0.1:62567 accepted //securepubads.g.doubleclick.net:443 [http-in -> proxy]
+2025/11/30 08:10:13 127.0.0.1:62569 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:10:13 127.0.0.1:62573 accepted //wave.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:10:13 127.0.0.1:62575 accepted //event-ingestor.judy.pnap.aditude.cloud:443 [http-in -> proxy]
+2025/11/30 08:10:14 127.0.0.1:62577 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:10:14 127.0.0.1:62579 accepted //api-v2.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:10:14 127.0.0.1:62581 accepted //sb.scorecardresearch.com:443 [http-in -> proxy]
+2025/11/30 08:10:15 127.0.0.1:62585 accepted //a-v2.sndcdn.com:443 [http-in -> proxy]
+2025/11/30 08:10:15 127.0.0.1:62587 accepted //assets.web.soundcloud.cloud:443 [http-in -> proxy]
+2025/11/30 08:10:16 127.0.0.1:62589 accepted //dwt.soundcloud.com:443 [http-in -> proxy]
+2025/11/30 08:10:16 127.0.0.1:62591 accepted //o4505708692307968.ingest.us.sentry.io:443 [http-in -> proxy]
+2025/11/30 08:10:17 127.0.0.1:62593 accepted //profile.accounts.firefox.com:443 [http-in -> proxy]
+2025/11/30 08:10:17 127.0.0.1:62595 accepted //sync-1-us-west1-g.sync.services.mozilla.com:443 [http-in -> proxy]
+2025/11/30 08:10:34 127.0.0.1:62603 accepted //www.facebook.com:443 [http-in -> proxy]
+2025/11/30 08:10:34 127.0.0.1:62605 accepted //www.facebook.com:443 [http-in -> proxy]
+2025/11/30 08:11:51 127.0.0.1:62636 accepted //trc-events.taboola.com:443 [http-in -> proxy]
+2025/11/30 08:12:15 [Warning] [3406781623] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:b28:f23f:f005::a:443 > address 2001:b28:f23f:f005::a:443: too many colons in address
+2025/11/30 08:12:15 [Warning] [1046577973] app/proxyman/inbound: connection ends > proxy/http: malformed proxy host: 2001:67c:4e8:f004::b:443 > address 2001:67c:4e8:f004::b:443: too many colons in address
+2025/11/30 08:12:15 127.0.0.1:62649 accepted http://91.108.56.178:80/api [http-in -> proxy]
+2025/11/30 08:12:15 127.0.0.1:62650 accepted http://[2001:b28:f23f:f005::a]:80/api [http-in -> proxy]
+2025/11/30 08:12:15 127.0.0.1:62651 accepted http://149.154.165.136:80/api [http-in -> proxy]
+2025/11/30 08:12:15 127.0.0.1:62645 accepted //91.108.56.178:443 [http-in -> proxy]
+2025/11/30 08:12:15 127.0.0.1:62654 accepted http://[2001:67c:4e8:f004::b]:80/api [http-in -> proxy]
+2025/11/30 08:12:15 127.0.0.1:62646 accepted //149.154.165.136:443 [http-in -> proxy]
+2025/11/30 08:12:15 [Warning] [1763250207] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:62651: wsasend: An existing connection was forcibly closed by the remote host.
+2025/11/30 08:12:15 [Warning] [2268662061] app/proxyman/inbound: connection ends > proxy/http: connection ends > proxy/http: failed to write response > write tcp 127.0.0.1:2081->127.0.0.1:62654: wsasend: An established connection was aborted by the software in your host machine.
+2025/11/30 08:12:30 127.0.0.1:62665 accepted //pixel.quantserve.com:443 [http-in -> proxy]
+2025/11/30 08:12:32 127.0.0.1:62670 accepted //activity.windows.com:443 [http-in -> proxy]
+2025/11/30 08:12:32 127.0.0.1:62672 accepted //incoming.telemetry.mozilla.org:443 [http-in -> proxy]
+2025/11/30 08:12:33 127.0.0.1:62675 accepted //www.gstatic.com:443 [http-in -> proxy]
+2025/11/30 08:12:33 127.0.0.1:62677 accepted //www.gstatic.com:443 [http-in -> proxy]
+2025/11/30 08:12:33 127.0.0.1:62679 accepted //www.gstatic.com:443 [http-in -> proxy]
+2025/11/30 08:12:33 127.0.0.1:62683 accepted //www.gstatic.com:443 [http-in -> proxy]
+2025/11/30 08:12:33 127.0.0.1:62685 accepted //www.gstatic.com:443 [http-in -> proxy]
+2025/11/30 08:12:35 127.0.0.1:62690 accepted //ssl.gstatic.com:443 [http-in -> proxy]
+2025/11/30 08:12:35 127.0.0.1:62692 accepted //ssl.gstatic.com:443 [http-in -> proxy]
